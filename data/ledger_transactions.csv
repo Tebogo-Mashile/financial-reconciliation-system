@@ -1,0 +1,7 @@
+transaction_id,reference,date,amount,description
+L001,INV-1001,2026-11-01,1250.00,Office supplies
+L002,INV-1002,2026-11-02,875.50,Travel reimbursement
+L003,INV-1003,2026-11-03,2000.00,Software subscription
+L004,INV-1004,2026-11-04,450.00,Stationery
+L005,INV-1008,2026-11-08,625.00,Consulting
+L006,INV-1006,2026-11-06,300.00,Training

@@ -1,0 +1,8 @@
+transaction_id,reference,date,amount,description
+B001,INV-1001,2026-11-01,1250.00,Office supplies
+B002,INV-1002,2026-11-02,875.50,Travel reimbursement
+B003,INV-1003,2026-11-03,2100.00,Software subscription
+B004,INV-1004,2026-11-04,450.00,Stationery
+B005,INV-1005,2026-11-05,999.99,Equipment
+B006,INV-1006,2026-11-06,300.00,Training
+B007,INV-1007,2026-11-07,150.00,Parking
